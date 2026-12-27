@@ -15,6 +15,7 @@ This repo is produced by an automated research pipeline with human review. Every
 
 ## Index of weeks
 
+- **2026-W52**: [ten things to try](weeks/2026-W52/ten-things.md) · [library highlights](weeks/2026-W52/library-highlights.md)
 - **2026-W51**: [ten things to try](weeks/2026-W51/ten-things.md) · [library highlights](weeks/2026-W51/library-highlights.md)
 - **2026-W50**: [ten things to try](weeks/2026-W50/ten-things.md) · [library highlights](weeks/2026-W50/library-highlights.md)
 - **2026-W49**: [ten things to try](weeks/2026-W49/ten-things.md) · [library highlights](weeks/2026-W49/library-highlights.md)
